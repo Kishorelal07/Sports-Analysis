@@ -1,7 +1,11 @@
 {
   "name": "cricket-analytics-frontend",
   "version": "1.0.0",
+  "description": "h25-sports",
+  "license": "ISC",
+  "author": "",
   "type": "module",
+  "main": "postcss.config.js",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -27,9 +31,5 @@
     "autoprefixer": "^10.4.16",
     "postcss": "^8.4.32",
     "vitest": "^1.0.4"
-  },
-  "description": "h25-sports",
-  "main": "postcss.config.js",
-  "author": "",
-  "license": "ISC"
+  }
 }
